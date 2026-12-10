@@ -3,12 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\GreatFarzad\\source\\repos\\python_bax\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\GreatFarzad\\source\\repos\\python_bax\\selectionsort.py||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:selectionsort.py||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\GreatFarzad\\source\\repos\\python_bax\\test.py||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:test.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\GreatFarzad\\source\\repos\\python_bax\\Maths.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Maths.py||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,12 +14,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 21,
+          "SelectedChildIndex": 20,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
@@ -107,27 +99,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "selectionsort.py",
-              "DocumentMoniker": "C:\\Users\\GreatFarzad\\source\\repos\\python_bax\\selectionsort.py",
-              "RelativeDocumentMoniker": "selectionsort.py",
-              "ToolTip": "C:\\Users\\GreatFarzad\\source\\repos\\python_bax\\selectionsort.py",
-              "RelativeToolTip": "selectionsort.py",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Title": "Maths.py",
+              "DocumentMoniker": "C:\\Users\\GreatFarzad\\source\\repos\\python_bax\\Maths.py",
+              "RelativeDocumentMoniker": "Maths.py",
+              "ToolTip": "C:\\Users\\GreatFarzad\\source\\repos\\python_bax\\Maths.py",
+              "RelativeToolTip": "Maths.py",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACYAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
-              "WhenOpened": "2026-10-23T14:38:32.818Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "test.py",
-              "DocumentMoniker": "C:\\Users\\GreatFarzad\\source\\repos\\python_bax\\test.py",
-              "RelativeDocumentMoniker": "test.py",
-              "ToolTip": "C:\\Users\\GreatFarzad\\source\\repos\\python_bax\\test.py",
-              "RelativeToolTip": "test.py",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
-              "WhenOpened": "2026-10-23T14:10:50.683Z",
+              "WhenOpened": "2026-12-03T17:35:51.996Z",
               "EditorCaption": ""
             }
           ]
