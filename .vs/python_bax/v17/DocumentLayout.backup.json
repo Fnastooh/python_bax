@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\GreatFarzad\\source\\repos\\python_bax\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\GreatFarzad\\source\\repos\\python_bax\\Maths.py||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Maths.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\GreatFarzad\\source\\repos\\python_bax\\Exception.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Exception.py||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
   "DocumentGroupContainers": [
@@ -99,14 +99,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Maths.py",
-              "DocumentMoniker": "C:\\Users\\GreatFarzad\\source\\repos\\python_bax\\Maths.py",
-              "RelativeDocumentMoniker": "Maths.py",
-              "ToolTip": "C:\\Users\\GreatFarzad\\source\\repos\\python_bax\\Maths.py",
-              "RelativeToolTip": "Maths.py",
-              "ViewState": "AgIAACcAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Title": "Exception.py",
+              "DocumentMoniker": "C:\\Users\\GreatFarzad\\source\\repos\\python_bax\\Exception.py",
+              "RelativeDocumentMoniker": "Exception.py",
+              "ToolTip": "C:\\Users\\GreatFarzad\\source\\repos\\python_bax\\Exception.py",
+              "RelativeToolTip": "Exception.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
-              "WhenOpened": "2026-12-03T17:35:51.996Z",
+              "WhenOpened": "2026-12-10T17:40:29.532Z",
               "EditorCaption": ""
             }
           ]
